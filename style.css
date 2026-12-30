@@ -251,6 +251,25 @@ h1 {
   hyphens: auto;
 }
 
+.essay ul {
+  margin: 0 0 1.5rem;
+  padding-left: 1.35rem;
+}
+
+.essay ul li {
+  margin-bottom: 0.85rem;
+}
+
+.essay code,
+.footnotes code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.82em;
+  background: var(--paper-elevated);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 0.08em 0.34em;
+}
+
 /* Classical drop cap on opening paragraph */
 .drop-cap::first-letter {
   font-family: var(--font-display);
@@ -356,7 +375,7 @@ h1 {
 
 /* Classical print comparative table */
 .table-wrap {
-  max-width: var(--measure);
+  max-width: 100%;
   margin: 2.2rem 0;
   overflow-x: auto;
 }
@@ -365,14 +384,14 @@ h1 {
   width: 100%;
   border-collapse: collapse;
   font-family: var(--font-ui);
-  font-size: 0.86rem;
-  line-height: 1.55;
+  font-size: 0.81rem;
+  line-height: 1.52;
   font-variant-numeric: tabular-nums;
 }
 
 .editorial-table caption {
   text-align: left;
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -384,7 +403,7 @@ h1 {
 .editorial-table td {
   text-align: left;
   vertical-align: top;
-  padding: 0.8rem 0.85rem 0.8rem 0;
+  padding: 0.72rem 0.75rem 0.72rem 0;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -402,7 +421,7 @@ h1 {
 .editorial-table td:first-child {
   font-weight: 600;
   color: var(--ink);
-  width: 24%;
+  width: 19%;
 }
 
 /* Section ornament */
