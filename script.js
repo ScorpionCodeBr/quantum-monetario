@@ -2,6 +2,14 @@
   "use strict";
 
   const root = document.documentElement;
+  const lang = (root.lang || "pt-BR").slice(0, 2).toLowerCase();
+  const labels = {
+    pt: { night: "Modo noite", paper: "Papel marfim" },
+    en: { night: "Night mode", paper: "Ivory paper" },
+    es: { night: "Modo noche", paper: "Papel marfil" }
+  };
+  const T = labels[lang] || labels.pt;
+
   const progressBar = document.getElementById("reading-progress");
   const themeBtn = document.getElementById("toggle-theme");
   const incBtn = document.getElementById("font-increase");
@@ -20,12 +28,18 @@
   window.addEventListener("resize", updateProgress, { passive: true });
   updateProgress();
 
-  // Theme toggle (Ivory / Night)
+  // Theme toggle (Ivory / Night), localized per edition
+  function syncThemeBtn() {
+    if (!themeBtn) return;
+    const isDark = root.getAttribute("data-theme") === "dark";
+    themeBtn.textContent = isDark ? T.paper : T.night;
+  }
+
   const savedTheme = localStorage.getItem("qm-theme");
   if (savedTheme === "dark") {
     root.setAttribute("data-theme", "dark");
-    if (themeBtn) themeBtn.textContent = "Papel marfim";
   }
+  syncThemeBtn();
 
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
@@ -33,16 +47,15 @@
       if (isDark) {
         root.removeAttribute("data-theme");
         localStorage.setItem("qm-theme", "light");
-        themeBtn.textContent = "Modo noite";
       } else {
         root.setAttribute("data-theme", "dark");
         localStorage.setItem("qm-theme", "dark");
-        themeBtn.textContent = "Papel marfim";
       }
+      syncThemeBtn();
     });
   }
 
-  // Comfortable font-size adjustment (1.05rem – 1.4rem)
+  // Comfortable font-size adjustment (1.0rem – 1.4rem)
   let currentSize = parseFloat(localStorage.getItem("qm-font-size") || "1.1875");
   if (Number.isNaN(currentSize) || currentSize < 1.0 || currentSize > 1.45) {
     currentSize = 1.1875;

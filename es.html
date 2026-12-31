@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>El Quantum de la Impresión Monetaria — Artículo de Opinión</title>
-  <meta name="description" content="Ensayo sobre la opacidad de la emisión estatal de papel moneda, la falsificación sofisticada como arma de guerra, los riesgos de la tercerización privada y la auditabilidad continua en blockchain.">
+  <meta name="description" content="Ensayo fundamentado sobre la opacidad de la emisión estatal de moneda, la falsificación sofisticada como arma de guerra, los riesgos históricos y actuales de la tercerización privada, la falacia del número de serie y la auditabilidad criptográfica continua.">
   <meta name="author" content="ScorpionCodeBr">
   <meta property="og:title" content="El Quantum de la Impresión Monetaria">
-  <meta property="og:description" content="Por qué la opacidad del papel moneda expone a ciudadanos y naciones a la emisión invisible, la falsificación sofisticada y la fragilidad contable.">
+  <meta property="og:description" content="Por qué la opacidad del papel moneda expone a ciudadanos y naciones a la emisión invisible, la falsificación estatal y la fragilidad contable — y qué cambia con la auditabilidad criptográfica.">
   <meta property="og:type" content="article">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%237A2828'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='17' font-weight='700' fill='%23FAF6EE'%3EQ%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -34,28 +35,28 @@
   <main class="page" id="topo">
     <article>
       <header class="article-header">
-        <p class="kicker">Artículo de Opinión</p>
+        <p class="kicker">Artículo de Opinión · Edición Revisada y Fundamentada</p>
         <h1>El Quantum de la Impresión Monetaria</h1>
         <p class="standfirst">
-          La opacidad del papel moneda obliga al ciudadano a depositar fe ciega en cifras que no puede auditar — abriendo espacio para emisión silenciosa, desvíos internos, tercerización vulnerable y ataques inflacionarios mediante falsificación sofisticada.
+          La opacidad del papel moneda obliga al ciudadano a depositar fe ciega en cifras que no puede auditar — exponiendo economías a emisión sin escrutinio público, tercerización vulnerable en imprentas privadas, ataques inflacionarios por falsificación estatal y un stock oculto de billetes falsos que nadie logra contar.
         </p>
         <div class="byline">
           <span>Por <strong>ScorpionCodeBr</strong></span>
           <span class="byline-sep" aria-hidden="true">·</span>
-          <time datetime="2026-12-29">29 de diciembre de 2026</time>
+          <time datetime="2026-12-30">Revisado el 30 de diciembre de 2026</time>
           <span class="byline-sep" aria-hidden="true">·</span>
-          <span>Lectura de 6 minutos</span>
+          <span>Lectura de 10 minutos</span>
         </div>
       </header>
 
       <nav class="toc" aria-label="Índice del ensayo">
         <p class="toc-title">En este ensayo</p>
         <ol>
-          <li><a href="#fe-obligatoria">La fe obligatoria en la cifra oficial</a></li>
-          <li><a href="#arma-de-guerra">La falsificación sofisticada como arma de guerra</a></li>
-          <li><a href="#prensas-privadas">Imprentas privadas y cinco minutos más</a></li>
-          <li><a href="#falacia-serie">La falacia del número de serie y lo falso que circula</a></li>
-          <li><a href="#auditoria-continua">De la confianza ciega a la auditoría continua</a></li>
+          <li><a href="#fe-obligatoria">La fe obligatoria en la cifra oficial — de la base física a los agregados amplios</a></li>
+          <li><a href="#arma-de-guerra">La falsificación sofisticada como arma de guerra: de 1776 a las supernotas</a></li>
+          <li><a href="#prensas-privadas">Imprentas privadas, tercerización y cinco minutos más</a></li>
+          <li><a href="#falacia-serie">La falacia del número de serie y lo falso que nadie puede contar</a></li>
+          <li><a href="#auditoria-continua">De la confianza ciega a la auditoría criptográfica continua</a></li>
         </ol>
       </nav>
 
@@ -63,23 +64,27 @@
         <section id="fe-obligatoria">
           <h2><span class="section-num">I</span>La fe obligatoria en la cifra oficial</h2>
           <p class="drop-cap">
-            La realidad incómoda del sistema monetario tradicional es directa: las casas de moneda y los bancos centrales de cada país pueden imprimir el <em>quantum</em> de dinero que decidan sin ofrecer a los ciudadanos ningún mecanismo concreto de auditoría independiente en tiempo real. En la práctica, estamos obligados a creer en los boletines oficiales. No sorprende que, en numerosos países, esas cifras pierdan credibilidad cuando la percepción cotidiana del mercado — visible en los precios y contratos — indica mucho más circulante del admitido.
+            La realidad incómoda del sistema monetario tradicional es directa: las casas de moneda y los bancos centrales deciden el <em>quantum</em> de dinero emitido sin ofrecer a los ciudadanos ningún mecanismo independiente de auditoría en tiempo real. Es cierto que, en economías contemporáneas, el efectivo físico representa solo una fracción de la liquidez total — en Brasil, según el Banco Central (noviembre de 2026), la base monetaria alcanzaba <strong>R$ 442,3 mil millones</strong> y el M1 llegaba a <strong>R$ 665,7 mil millones</strong>, mientras que el M2 sumaba <strong>R$ 7,9 billones</strong> y el M4 superaba <strong>R$ 15 billones</strong><a class="fn-ref" href="#fn1" id="ref1">[1]</a>. Sin embargo, tanto en el billete físico como en la moneda escritural bancaria, la sociedad depende de boletines autodeclarados — sujetos a revisiones retrospectivas e incluso, en crisis graves, al silencio estadístico total.
           </p>
 
           <aside class="margin-note">
-            <span class="margin-note-label">Auditabilidad</span>
-            En un libro mayor público como Bitcoin, cualquier persona con un nodo doméstico verifica en segundos la oferta exacta en circulación — sin pedir permiso a ninguna autoridad.
+            <span class="margin-note-label">Opacidad documentada</span>
+            El Banco Central de Venezuela (BCV) interrumpió durante años la publicación regular de inflación e indicadores monetarios; en Zimbabue, las pérdidas cuasifiscales monetizadas alcanzaron ~75% del PIB en 2006 (FMI).
           </aside>
 
           <p>
-            Al comparar ese arreglo con una blockchain pública, el contraste es estructural. En Bitcoin, el <em>quantum</em> exacto de unidades emitidas y circulantes puede calcularse en cualquier instante, bajo un techo algorítmico rígido de 21 millones de unidades. Ningún comité a puerta cerrada puede ordenar discretamente una emisión adicional lejos de la mirada pública. En los sistemas fiduciarios estatales, expandir la base monetaria fuera del escrutinio público introduce distorsiones de precios, erosiona el poder adquisitivo y transfiere riqueza silenciosamente.
+            No es una hipótesis lejana. En crisis fiscales extremas —como Zimbabue en 2006–2008 y Venezuela entre 2015 y 2025<a class="fn-ref" href="#fn2" id="ref2">[2]</a>—, autoridades monetarias expandieron la oferta lejos del escrutinio público y suspendieron estadísticas oficiales, obligando a los ciudadanos a leer la dilución monetaria directamente en las góndolas y el dólar paralelo.
+          </p>
+
+          <p>
+            Frente a un libro mayor público verificable como Bitcoin, el contraste es arquitectónico. Cualquier persona con un nodo doméstico audita el conjunto completo de UTXOs desde el bloque génesis y verifica el <em>quantum</em> exacto en circulación hasta la octava cifra decimal bajo el límite de 21 millones. El software no es infalible: el 15 de agosto de 2010, un desbordamiento entero (<code>CVE-2010-5139</code>) creó indebidamente 184,4 mil millones de bitcoins en el bloque 74.638<a class="fn-ref" href="#fn3" id="ref3">[3]</a>. La diferencia decisiva estuvo en la velocidad de detección: al ser públicamente auditable en tiempo real, la falla fue descubierta y neutralizada <strong>en pocas horas</strong>, no años después.
           </p>
         </section>
 
         <section id="arma-de-guerra">
           <h2><span class="section-num">II</span>La falsificación sofisticada como arma de guerra</h2>
           <p>
-            El problema supera la discrecionalidad de un banco central. El papel moneda físico posee vulnerabilidades intrínsecas que lo convierten en blanco estratégico. La historia — retratada en el cine por <em>Los Falsificadores</em><a class="fn-ref" href="#fn1" id="ref1">[1]</a> — registra naciones en guerra movilizando recursos estatales para falsificar con extrema fidelidad la moneda del enemigo.
+            El papel moneda físico porta vulnerabilidades intrínsecas que históricamente lo convirtieron en arma de guerra económica. Durante la Guerra de Independencia estadounidense (1776–1780), fuerzas británicas imprimieron billetes <em>Continentales</em> falsos a bordo del <em>HMS Phoenix</em> y en Nueva York ocupada, socavando la moneda rebelde y obligando al Congreso Continental a retirar sus emisiones en 1780<a class="fn-ref" href="#fn4" id="ref4">[4]</a>.
           </p>
 
           <blockquote class="pull-quote">
@@ -87,90 +92,116 @@
           </blockquote>
 
           <p>
-            La lógica estratégica es devastadora. Al inyectar billetes indistinguibles en la economía rival, el agresor parasita riqueza real — adquiriendo insumos o divisas con papel de costo mínimo — mientras expande artificialmente el medio circulante líquido del país objetivo. Dado que la seguridad económica nacional depende del control del circulante y la inflación, un Estado hostil puede inyectar billetes falsos de forma secreta y provocar un alza generalizada de precios sin disparar un solo tiro.
+            El caso más célebre del siglo XX —retratado en el filme <em>Los Falsificadores</em><a class="fn-ref" href="#fn5" id="ref5">[5]</a>— fue la <strong>Operación Bernhard</strong> (1942–1945). Según registros oficiales del propio <strong>Bank of England</strong>, el régimen nazi imprimió en Sachsenhausen <strong>casi 9 millones de billetes falsos por £134 millones</strong> — más del <strong>10% de todos los billetes entonces en circulación en el Reino Unido</strong><a class="fn-ref" href="#fn6" id="ref6">[6]</a>. Calificados por expertos británicos como “las falsificaciones más peligrosas jamás vistas”, obligaron a introducir el primer hilo metálico (1940) y a <strong>suspender en 1943 toda emisión superior a £5</strong>.
           </p>
 
           <aside class="margin-note">
-            <span class="margin-note-label">Precedente histórico</span>
-            En la Operación Bernhard (1942–1945), el régimen nazi produjo millones de libras esterlinas falsas de altísima calidad para financiar operaciones externas e intentar desestabilizar la economía británica.
+            <span class="margin-note-label">Siglo XXI · Supernotas</span>
+            Informes del <em>Congressional Research Service</em> (CRS) y del Servicio Secreto de EE. UU. documentaron decenas de millones de dólares en <em>supernotes</em> de US$ 100 atribuidas a Corea del Norte.
           </aside>
+
+          <p>
+            La táctica no murió en 1945: en la era contemporánea, las llamadas <strong><em>supernotes</em> de US$ 100</strong> documentadas por el Servicio Secreto estadounidense y el <em>Congressional Research Service</em><a class="fn-ref" href="#fn7" id="ref7">[7]</a> llegaron a tal circulación en 2005 que bancos comerciales en Irlanda suspendieron temporalmente el cambio de billetes de US$ 100.
+          </p>
         </section>
 
         <section id="prensas-privadas">
           <h2><span class="section-num">III</span>Imprentas privadas y cinco minutos más</h2>
           <p>
-            Si la exposición geopolítica exige control máximo sobre planchas y papel de seguridad, llama aún más la atención que diversas empresas privadas sean capaces de imprimir billetes oficiales con plena fidelidad. La tercerización física de la soberanía monetaria es real: el propio Brasil ya contrató la impresión de billetes en el exterior<a class="fn-ref" href="#fn2" id="ref2">[2]</a>.
+            La mayor parte de los países terceriza parte o toda su fabricación física de dinero en un reducido oligopolio privado (<em>De La Rue</em>, <em>Giesecke+Devrient</em>, <em>Crane Currency</em>, <em>Oberthur Fiduciaire</em>). Incluso Brasil —con su propia Casa de Moneda— contrató producción en el exterior: en <strong>2017</strong> encargó <strong>100 millones de billetes de R$ 2</strong> a la empresa sueca <strong>Crane AB</strong> (prefijo de serie <code>DZ</code>), y en <strong>2019</strong> contrató a la <em>Royal Dutch Mint</em> (Países Bajos) para acuñar <strong>97,2 millones de monedas de 5 centavos</strong> (~30%) y <strong>47,2 millones de 50 centavos</strong> (~25%)<a class="fn-ref" href="#fn8" id="ref8">[8]</a>.
           </p>
-          <p>
-            ¿Qué garantiza con certeza verificable que una empresa privada contratada no imprima un lote adicional para beneficio propio? Nada puede garantizarlo de manera absoluta. Los controles contables nacionales han resultado históricamente permeables frente al lavado de dinero del crimen organizado.
-          </p>
-          <p>
-            La misma duda recae sobre las propias casas de moneda estatales: ¿quién garantiza que altos mandos no autoricen cinco minutos adicionales de impresión para provecho personal o para financiar un grupo estatal fuera del presupuesto? Una vez que los billetes salen en camiones blindados y se mezclan en la economía, solo una investigación excepcional y tardía podría detectarlo.
-          </p>
-        </section>
 
-        <section id="falacia-serie">
-          <h2><span class="section-num">IV</span>La falacia del número de serie y lo falso que circula</h2>
           <p>
-            Suele invocarse el número de serie impreso en cada billete como garantía de unicidad. Es una ilusión: el papel moneda no consulta ningún registro central cuando cambia de manos en el comercio. Dos, diez o mil billetes con el mismo número de serie pueden circular simultáneamente en distintas ciudades sin encontrarse jamás ni levantar sospechas.
+            La pregunta es ineludible: ¿qué garantiza, de forma verificable por la sociedad, que una imprenta privada o funcionarios internos nunca dejen correr las prensas “cinco minutos más”? La historia aporta tres pruebas contundentes:
           </p>
 
           <aside class="margin-note">
-            <span class="margin-note-label">Volumen desconocido</span>
-            Las estadísticas de incautación solo miden los billetes falsos descubiertos — nunca el stock real que sigue circulando en billeteras y cajas.
+            <span class="margin-note-label">Alves dos Reis (1925)</span>
+            Con contratos falsificados, encargó 200.000 billetes legítimos de 500 escudos a la propia imprenta británica del Banco de Portugal: eran físicamente auténticos y solo cayeron al cruzarse series duplicadas en Oporto.
+          </aside>
+
+          <ul>
+            <li><strong>Escándalo del Banco de Portugal (1925):</strong> Artur Virgílio Alves dos Reis convenció a <em>Waterlow &amp; Sons</em> —imprenta privada londinense oficial del Banco de Portugal— de imprimir <strong>200.000 billetes auténticos de 500 escudos</strong> con las planchas y el papel reales<a class="fn-ref" href="#fn9" id="ref9">[9]</a>.</li>
+            <li><strong>Falsificación de certificados en De La Rue (2010):</strong> empleados de la planta de Overton falsificaron deliberadamente certificados de calidad de papel destinado a bancos centrales (incluido el <em>Reserve Bank of India</em>), provocando una investigación del <em>Serious Fraud Office</em> británico y la renuncia del CEO<a class="fn-ref" href="#fn10" id="ref10">[10]</a>.</li>
+            <li><strong>Los billetes desaparecidos de Liberia (2018–2019):</strong> una auditoría forense de <strong>Kroll</strong> (USAID) reveló que se imprimieron <strong>LRD 15,506 mil millones</strong> (LRD 506 millones por encima del contrato inicial), que el Banco Central de Liberia inyectó <strong>LRD 10,146 mil millones</strong> sin retirar ni destruir los billetes viejos equivalentes y que las bóvedas físicas <strong>no conciliaban con su propia contabilidad</strong><a class="fn-ref" href="#fn11" id="ref11">[11]</a>.</li>
+          </ul>
+        </section>
+
+        <section id="falacia-serie">
+          <h2><span class="section-num">IV</span>La falacia del número de serie y lo falso que nadie puede contar</h2>
+          <p>
+            El papel moneda es un <strong>instrumento físico al portador sin estado (<em>stateless bearer instrument</em>)</strong>: no consulta ningún registro cuando cambia de manos en un comercio. Múltiples billetes con idéntico número de serie pueden circular indefinidamente sin cruzarse; el control serial solo ocurre <em>ex post</em> si algún día ingresan a clasificadoras bancarias.
+          </p>
+
+          <aside class="margin-note">
+            <span class="margin-note-label">El punto ciego oficial</span>
+            En julio de 2026 (<em>IFDP 1404</em>), la propia Reserva Federal reconoce que el stock circulante de dólares falsos solo puede <em>estimarse</em> por inferencia estadística (US$ 15–30 millones en EE. UU.).
           </aside>
 
           <p>
-            Billetes falsos de excelente calidad circulan en la economía real en este mismo momento, alterando precios y transacciones. La cantidad verdadera de moneda falsa circulante nunca se conoce: solo se imagina por estimaciones indirectas.
-          </p>
-          <p>
-            Mientras un billete falso de alta fidelidad no es detectado, cumple íntegramente el rol de dinero durante meses o años. Solo sale de circulación si llega al filtro de un banco — y aun entonces, mecanismos de compensación o resarcimiento amortiguan la pérdida y ocultan la alarma, corroborando la fragilidad del papel moneda no auditable.
+            Las cifras oficiales confirman tanto la vigencia del fenómeno como su opacidad: el <strong>Banco Central Europeo (BCE)</strong> retiró <strong>444.000 billetes falsos en 2025</strong> (14 por millón; 554.000 en 2024)<a class="fn-ref" href="#fn12" id="ref12">[12]</a>; la <strong>Reserva Federal</strong> publicó en julio de 2026 su estudio de estimación indirecta <em>IFDP 1404</em><a class="fn-ref" href="#fn13" id="ref13">[13]</a>; y el <strong>BCB</strong> retira decenas de miles de reales falsos cada año (más de 10 millones acumulados)<a class="fn-ref" href="#fn14" id="ref14">[14]</a>. Además, <strong>bajo las reglas del BCB (igual que en EE. UU. y la Eurozona), el billete falso recibido en el comercio no se reembolsa</strong><a class="fn-ref" href="#fn15" id="ref15">[15]</a>: el último ciudadano honesto absorbe en silencio el 100% de la pérdida —salvo si se demuestra que salió de un cajero automático, caso en el que el banco responde y diluye el costo en seguros y comisiones.
           </p>
         </section>
 
         <section id="auditoria-continua">
-          <h2><span class="section-num">V</span>De la confianza ciega a la auditoría continua</h2>
+          <h2><span class="section-num">V</span>De la confianza ciega a la auditoría criptográfica continua</h2>
           <p>
-            Al reunir todas las piezas — emisión oficial opaca, falsificación bélica, imprentas privadas, riesgo de lotes paralelos internos e incapacidad de medir el circulante falso — el diagnóstico es inequívoco. El talón de Aquiles del papel moneda es arquitectónico: exige fe en procesos físicos cerrados imposibles de inspeccionar por la ciudadanía.
+            El talón de Aquiles del papel moneda es <strong>arquitectónico</strong>. Pero conviene evitar un atajo engañoso: <strong>digitalizar la moneda estatal mediante un libro cerrado (reservas electrónicas o CBDC opaca) elimina la falsificación física y las imprentas tercerizadas, pero no resuelve por sí sola la auditabilidad pública de la oferta</strong>. La verdadera integridad monetaria exige combinar liquidación digital con <strong>pruebas criptográficas abiertas</strong> (como la auditoría UTXO en Bitcoin o árboles <em>Merkle-Sum</em> y compromisos de conocimiento cero en infraestructura soberana), preservando al mismo tiempo la privacidad cotidiana que el efectivo todavía defiende.
           </p>
 
           <div class="table-wrap">
             <table class="editorial-table">
-              <caption>Cuadro comparativo — Verificabilidad de la oferta monetaria</caption>
+              <caption>Cuadro comparativo — Verificabilidad de la oferta y resiliencia ante falsificación</caption>
               <thead>
                 <tr>
                   <th scope="col">Dimensión</th>
                   <th scope="col">Papel moneda estatal</th>
-                  <th scope="col">Blockchain pública (ej.: Bitcoin)</th>
+                  <th scope="col">Moneda estatal digital cerrada (CBDC / reservas opacas)</th>
+                  <th scope="col">Libro público verificable (Bitcoin / pruebas criptográficas)</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>Oferta total</td>
-                  <td>Declarada por boletines oficiales; no auditable en tiempo real por el ciudadano.</td>
-                  <td>Calculable matemáticamente en cualquier instante; tope algorítmico de 21 millones.</td>
+                  <td>Auditoría de oferta total</td>
+                  <td>Boletines oficiales periódicos; imposible auditar el stock físico en tiempo real.</td>
+                  <td>Contabilidad electrónica centralizada; sigue exigiendo fe en el operador.</td>
+                  <td>Verificable matemáticamente en tiempo real por cualquier ciudadano.</td>
                 </tr>
                 <tr>
-                  <td>Emisión extra secreta</td>
-                  <td>Físicamente posible por orden cerrada, desvío interno o lote paralelo.</td>
-                  <td>Rechazada automáticamente por las reglas de consenso de todos los nodos.</td>
+                  <td>Emisión extra opaca</td>
+                  <td>Posible por decisión cerrada, tirada paralela o fallo de destrucción de billetes viejos.</td>
+                  <td>Posible por decisión interna si no existen pruebas públicas obligatorias.</td>
+                  <td>Rechazada automáticamente por consenso; fallos (<code>CVE-2010-5139</code>) detectados en horas.</td>
                 </tr>
                 <tr>
-                  <td>Falsificación y duplicidad</td>
-                  <td>Números de serie duplicados circulan sin detección hasta revisión bancaria.</td>
-                  <td>El doble gasto y la creación fuera de regla son criptográficamente inválidos en origen.</td>
+                  <td>Falsificación y doble gasto</td>
+                  <td>Portador sin estado; series duplicadas circulan hasta eventual triaje bancario.</td>
+                  <td>Eliminada digitalmente por control central de saldos.</td>
+                  <td>Criptográficamente inválidos en origen bajo consenso válido.</td>
                 </tr>
                 <tr>
-                  <td>Ataque externo</td>
-                  <td>Vulnerable a inyección sofisticada de billetes falsos por Estados rivales en guerra.</td>
-                  <td>Inmune a falsificación de unidades; la verificación no depende de fronteras ni imprentas.</td>
+                  <td>Ataque estatal externo</td>
+                  <td>Vulnerable a falsificación bélica (Bernhard, <em>supernotes</em>) y fallos en imprentas.</td>
+                  <td>Inmune a falsificación física; expuesto a riesgos cibernéticos y geopolíticos.</td>
+                  <td>Inmune a falsificación de unidades; verificación distribuida sin fronteras.</td>
+                </tr>
+                <tr>
+                  <td>Privacidad y uso <em>offline</em></td>
+                  <td>Alta privacidad y resiliencia <em>offline</em> nativa — principal virtud del efectivo.</td>
+                  <td>Alta trazabilidad centralizada; exige salvaguardas legales estrictas.</td>
+                  <td>Seudonimato público (requerirá pruebas de conocimiento cero para unir sigilo y auditoría).</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
+          <aside class="margin-note">
+            <span class="margin-note-label">El dilema de la privacidad</span>
+            El efectivo sobrevive por dos virtudes legítimas: funciona sin red y protege la privacidad cotidiana. La meta no es construir un panóptico, sino lograr <em>transparencia asimétrica</em>: privacidad para el ciudadano y auditoría implacable sobre el emisor.
+          </aside>
+
           <p>
-            Defender la transparencia monetaria no es un capricho tecnológico, sino una cuestión fundamental de soberanía económica e integridad pública. Mientras el medio circulante pueda expandirse en la sombra, el ciudadano seguirá pagando la factura invisible de la desvalorización. La lección de los sistemas abiertos es irreversible: en materia de dinero, aquello que no puede ser verificado por todos termina siendo abusado por unos pocos.
+            Defender la transparencia monetaria es una cuestión elemental de soberanía económica. La lección de los sistemas abiertos y verificables es irreversible: en materia de dinero, aquello que no puede ser verificado por todos termina, tarde o temprano, siendo abusado por unos pocos.
           </p>
         </section>
 
@@ -179,34 +210,38 @@
         <section class="footnotes" aria-label="Notas y referencias">
           <h2>Notas y Referencias</h2>
           <ol>
-            <li id="fn1">
-              <em>Los Falsificadores</em> (<em>Die Fälscher</em>, 2007), película dirigida por Stefan Ruzowitzky, retrata la Operación Bernhard — el programa nazi de la Segunda Guerra Mundial para falsificar libras esterlinas a gran escala. <a href="#ref1" aria-label="Volver al texto">↩</a>
-            </li>
-            <li id="fn2">
-              Sobre la contratación de impresión de billetes brasileños en el exterior, véase la referencia citada en el texto original: <a href="https://jus.com.br/noticias/84595/o-brasil-tem-solucao/2#fn6" target="_blank" rel="noopener noreferrer">Jus.com.br — “O Brasil tem solução?” (nota 6)</a>. <a href="#ref2" aria-label="Volver al texto">↩</a>
-            </li>
+            <li id="fn1">Banco Central de Brasil (BCB), <em>Estadísticas Monetarias y de Crédito</em> (28 dic. 2026, posición nov. 2026: base monetaria R$ 442,3 mil M, M1 R$ 665,7 mil M, M2 R$ 7,9 billones; M3 &gt; R$ 14,1 billones y M4 &gt; R$ 15,5 billones). <a href="#ref1" aria-label="Volver al texto">↩</a></li>
+            <li id="fn2">UK House of Commons Library, <em>Research Briefing CBP-12211</em> (sep. 2026) sobre el silencio estadístico del BCV; FMI, <em>Central Bank Quasi-Fiscal Losses and High Inflation in Zimbabwe</em> (~75% del PIB en 2006). <a href="#ref2" aria-label="Volver al texto">↩</a></li>
+            <li id="fn3">Incidente de desbordamiento en Bitcoin (15 ago. 2010, bloque 74.638), <code>CVE-2010-5139</code> (y parche preventivo <code>CVE-2018-17144</code> en 2018). <a href="#ref3" aria-label="Volver al texto">↩</a></li>
+            <li id="fn4">Federal Reserve Bank of Richmond, <em>The Counterfeiting Weapon</em> (2012); registros históricos de la falsificación británica de billetes <em>Continentales</em> (1776–1780). <a href="#ref4" aria-label="Volver al texto">↩</a></li>
+            <li id="fn5"><em>Los Falsificadores</em> (<em>Die Fälscher</em>, 2007), dirigida por Stefan Ruzowitzky, basada en las memorias de Adolf Burger. <a href="#ref5" aria-label="Volver al texto">↩</a></li>
+            <li id="fn6">Bank of England, <a href="https://www.bankofengland.co.uk/about/history" target="_blank" rel="noopener noreferrer"><em>Our History — Wartime banknote forgeries (Operation Bernhard)</em></a> (~9M billetes, £134M, &gt;10% del circulante británico, hilo metálico en 1940 y suspensión sobre £5 en 1943). <a href="#ref6" aria-label="Volver al texto">↩</a></li>
+            <li id="fn7">Congressional Research Service (CRS), <em>North Korean Counterfeiting of U.S. Currency</em> (RL33324, 2006/2009). <a href="#ref7" aria-label="Volver al texto">↩</a></li>
+            <li id="fn8">Datos oficiales del BCB reportados por <a href="https://www.cnnbrasil.com.br/economia/macroeconomia/brasil-tem-moedas-feitas-na-holanda-saiba-quanto-custa-fabricar-o-dinheiro/" target="_blank" rel="noopener noreferrer">CNN Brasil (jun. 2021)</a>: 100 millones de billetes de R$ 2 por <em>Crane AB</em> (2017, serie <code>DZ</code>) y monedas acuñadas por la <em>Royal Dutch Mint</em> (2019). <a href="#ref8" aria-label="Volver al texto">↩</a></li>
+            <li id="fn9">Caso Alves dos Reis (1925) y sentencia histórica <em>Banco de Portugal v Waterlow &amp; Sons Ltd</em> (House of Lords, 1932) sobre 200.000 billetes legítimos de 500 escudos. <a href="#ref9" aria-label="Volver al texto">↩</a></li>
+            <li id="fn10"><em>The Guardian</em>, <a href="https://www.theguardian.com/business/2010/sep/07/de-la-rue-serious-fraud-office" target="_blank" rel="noopener noreferrer"><em>De La Rue faces Serious Fraud Office inquiry over 'falsified documents'</em></a> (sep./dic. 2010). <a href="#ref10" aria-label="Volver al texto">↩</a></li>
+            <li id="fn11">Kroll Associates / USAID, <em>Scoping Report on Missing Liberian Banknotes</em> (mar. 2019): LRD 15,506 mil M impresos, LRD 10,146 mil M inyectados sin retirar billetes viejos y bóvedas sin conciliación contable. <a href="#ref11" aria-label="Volver al texto">↩</a></li>
+            <li id="fn12">Banco Central Europeo (BCE), <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260227~66abdc6895.en.html" target="_blank" rel="noopener noreferrer"><em>Number of counterfeit euro banknotes remains low in 2025</em></a> (27 feb. 2026: 444.000 retirados; 14 por millón; 554.000 en 2024). <a href="#ref12" aria-label="Volver al texto">↩</a></li>
+            <li id="fn13">Federal Reserve Board, <a href="https://www.federalreserve.gov/econres/ifdp/estimating-the-volume-of-counterfeit-us-currency-in-circulation.htm" target="_blank" rel="noopener noreferrer"><em>Estimating the Volume of Counterfeit U.S. Currency in Circulation</em></a> (IFDP nº 1404, jul. 2026). <a href="#ref13" aria-label="Volver al texto">↩</a></li>
+            <li id="fn14">Banco Central de Brasil, <a href="https://dadosabertos.bcb.gov.br/dataset/falsificacoes-por-ano-e-por-estado" target="_blank" rel="noopener noreferrer"><em>Portal de Datos Abiertos — Falsificaciones por año y estado</em></a>. <a href="#ref14" aria-label="Volver al texto">↩</a></li>
+            <li id="fn15">Banco Central de Brasil (<a href="https://www.bcb.gov.br/cedulasemoedas/analise_de_cedula_suspeita" target="_blank" rel="noopener noreferrer">BCB — Análisis de billete sospechoso</a>): los billetes falsos recibidos en el comercio se retiran sin reembolso; el banco solo responde si se prueba retiro en su cajero automático. <a href="#ref15" aria-label="Volver al texto">↩</a></li>
           </ol>
         </section>
 
-        <section class="footnotes" aria-label="Lecturas relacionadas en el ecosistema">
+        <section class="footnotes" aria-label="Lecturas relacionadas">
           <h2>Lecturas Relacionadas</h2>
           <ul>
-            <li>
-              <a href="https://scorpioncodebr.github.io/multilateral-clearing-economy/" target="_blank" rel="noopener noreferrer"><strong>La Economía Computarizada y la Cámara Multilateral de Compensación</strong></a> — Monografía trilingüe (EN/PT/ES) + simulador interactivo en vivo.
-            </li>
-            <li>
-              <a href="https://github.com/ScorpionCodeBr/bank-proof" target="_blank" rel="noopener noreferrer"><strong>BankProof</strong></a> — Prueba criptográfica continua de solvencia bancaria mediante árboles Merkle-Sum (verificada formalmente en Lean 4).
-            </li>
-            <li>
-              <a href="https://scorpioncodebr.github.io/propostas-drex-pix/" target="_blank" rel="noopener noreferrer"><strong>Propuestas Drex / Pix</strong></a> — Propuestas técnicas trilingües para infraestructura financiera programable.
-            </li>
+            <li><a href="https://scorpioncodebr.github.io/sovereign-fx-clearing/es.html" target="_blank" rel="noopener noreferrer"><strong>Digitalización Soberana de Monedas Extranjeras y Cámara Virtual de Cambio</strong></a> — Working paper trilíngue y simulador interactivo FMI BPM6 / PvP.</li>
+            <li><a href="https://scorpioncodebr.github.io/multilateral-clearing-economy/" target="_blank" rel="noopener noreferrer"><strong>La Economía Computarizada y la Cámara Multilateral de Compensación</strong></a> — Monografía trilíngue y simulador en vivo.</li>
+            <li><a href="https://github.com/ScorpionCodeBr/bank-proof" target="_blank" rel="noopener noreferrer"><strong>BankProof</strong></a> — Prueba criptográfica continua de solvencia bancaria mediante árboles Merkle-Sum.</li>
+            <li><a href="https://scorpioncodebr.github.io/propostas-drex-pix/es/" target="_blank" rel="noopener noreferrer"><strong>Infraestructura Financiera Programable (Drex / Pix)</strong></a> — Propuestas para el debate público.</li>
           </ul>
         </section>
       </div>
     </article>
 
     <footer class="colophon">
-      <span>Publicado por <strong>ScorpionCodeBr</strong> · Artículo de opinión.</span>
+      <span>Publicado por <strong>ScorpionCodeBr</strong> · Artículo de opinión revisado y fundamentado.</span>
       <span><a href="https://github.com/ScorpionCodeBr/quantum-monetario" target="_blank" rel="noopener noreferrer">Código fuente en GitHub</a> · <a href="#topo">Volver arriba ↑</a></span>
     </footer>
   </main>
